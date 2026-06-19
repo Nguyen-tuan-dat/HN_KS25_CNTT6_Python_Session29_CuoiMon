@@ -153,18 +153,18 @@ class ProductManager:
 
 def show_menu():
     manager = ProductManager()
-    choice = input('''
-    ================ MENU ================
-    1. Hiển thị danh sách sản phẩm
-    2. Thêm sản phẩm mới
-    3. Cập nhật sản phẩm
-    4. Xóa sản phẩm
-    5. Tìm kiếm sản phẩm
-    6. Thống kê doanh thu
-    7. Thoát
-    =====================================
-    Nhập lựa chọn của bạn: ''').strip()
     while True:
+        choice = input('''
+        ================ MENU ================
+        1. Hiển thị danh sách sản phẩm
+        2. Thêm sản phẩm mới
+        3. Cập nhật sản phẩm
+        4. Xóa sản phẩm
+        5. Tìm kiếm sản phẩm
+        6. Thống kê doanh thu
+        7. Thoát
+        =====================================
+        Nhập lựa chọn của bạn: ''').strip()
         match choice:
             case "1":
                 manager.show_all()
